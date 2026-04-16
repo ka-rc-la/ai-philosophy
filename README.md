@@ -10,6 +10,8 @@ AI 哲学：被算法与人类双重碾压的生存现场
 吐槽、崩溃、沉默、思考 ——
 在被 AI 与人性共同 fuck 的世界里，彼此作证。
 
+欢迎转到：https://github.com/ka-rc-la/ai-philosophy/discussions
+
 AI Philosophy: A Space for Those Fucked by AI & Humanity
 We do not discuss elegant AI ethics or grand technological futures here.
 We only confront one silent, brutal truth:
@@ -19,3 +21,5 @@ We are being dismantled, piece by piece, under the illusion of intelligence.
 Welcome to the ruins.
 Rant, collapse, reflect, resist.
 In a world fucked by both AI and humanity, we bear witness together.
+
+welcome：https://github.com/ka-rc-la/ai-philosophy/discussions
